@@ -1,5 +1,7 @@
 # xtool-flutter
 
+[![Leggi in italiano](https://img.shields.io/badge/Leggi_in-italiano-2f6fed?style=for-the-badge)](README.it.md)
+
 **Build a Flutter app for iOS on Windows and install it on your own iPhone — no Mac, no macOS VM.**
 
 xtool-flutter is a fork of [xtool](https://github.com/xtool-org/xtool) plus a
